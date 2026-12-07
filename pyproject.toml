@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bounty-submitgate"
+version = "0.1.0"
+description = "Pre-submission gate for bug bounty reports: MX check, Gmail attachment check, guessed-address warning, expected-value math. CLI + MCP server, stdlib only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["bug-bounty", "mcp", "cli", "triage", "security"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+]
+
+[project.scripts]
+bounty-submitgate = "bounty_submitgate.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
