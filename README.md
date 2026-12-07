@@ -1,5 +1,7 @@
 # bounty-submitgate
 
+[![bounty-submitgate MCP server](https://glama.ai/mcp/servers/Fuma2514/bounty-submitgate/badges/score.svg)](https://glama.ai/mcp/servers/Fuma2514/bounty-submitgate)
+
 **The 10-second gate between "report ready" and "report bounced, blocked, or sent to a guessed address."**
 
 A tiny CLI + MCP server for bug bounty hunters. Pure Python standard library —
